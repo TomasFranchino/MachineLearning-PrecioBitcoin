@@ -1,0 +1,32 @@
+
+--- pred_with_knnregressor.ipynb ---
+
+--- pred_with_knnregressor2.ipynb ---
+OUTPUT: RMSE 7 días: 4604.45
+
+--- pred_with_lr.ipynb ---
+
+--- pred_with_lr_2.ipynb ---
+OUTPUT: RMSE recursivo 7 días: 3400.99
+OUTPUT: RMSE recursivo 7 días: 7840.58
+
+--- pred_with_neural_network-1.ipynb ---
+OUTPUT: RMSE recursivo 7 días: 2680.29
+
+--- pred_with_neural_network_2.ipynb ---
+OUTPUT: Día  Predicción (USD)
+0  +1     110547.020741
+1  +2     112127.238230
+2  +3     114989.451858
+3  +4     114660.963408
+4  +5     113321.737810
+5  +6     114272.799096
+6  +7     113312.772184
+RMSE recursivo 7 días: 2631.94
+MAE recursivo 7 días: 1952.43
+
+--- pred_with_randomforest.ipynb ---
+OUTPUT: ✅ RMSE Corregido (en USD) en el conjunto de prueba: $29,989.31
+
+--- pred_with_xgb.ipynb ---
+OUTPUT: Scikit-learn GBM RMSE:34928.053319835235015
