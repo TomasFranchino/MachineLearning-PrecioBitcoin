@@ -1,4 +1,4 @@
-# MachineLearning-PrediccionBitcoin
+# MachineLearning-PrecioBitcoin
 
 **Predicción del precio de Bitcoin utilizando técnicas de Machine Learning para identificar oportunidades y patrones de mercado.**
 
@@ -50,8 +50,8 @@ Sigue estos pasos rápidos para clonar el repositorio y ejecutar mis análisis e
 
 1.  **Clona este repositorio:**
     ```bash
-    git clone https://github.com/TomasFranchino/MachineLearning-PrediccionBitcoin.git
-    cd MachineLearning-PrediccionBitcoin
+    git clone https://github.com/TomasFranchino/MachineLearning-PrecioBitcoin.git
+    cd MachineLearning-PrecioBitcoin
     ```
 2.  **Crea un entorno virtual (Recomendado):**
     ```bash
